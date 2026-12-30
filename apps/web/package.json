@@ -1,0 +1,30 @@
+{
+  "name": "@foundhouse/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint \"src/**/*.{ts,tsx}\"",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "echo \"Frontend tests start in Phase 5\""
+  },
+  "dependencies": {
+    "@foundhouse/shared": "*",
+    "next": "^15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "@tailwindcss/postcss": "^4.0.14",
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "eslint": "^9.22.0",
+    "tailwindcss": "^4.0.14",
+    "typescript": "^5.8.0",
+    "typescript-eslint": "^8.26.0"
+  }
+}
